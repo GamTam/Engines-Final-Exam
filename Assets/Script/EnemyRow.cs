@@ -4,17 +4,20 @@ using UnityEngine;
 
 public class EnemyRow : MonoBehaviour
 {
-    [SerializeField] private List<Enemy> _enemyList = new List<Enemy>();
+    [SerializeField] public List<Enemy> _enemyList = new List<Enemy>();
+
+    private Vector2 _startingPos;
     
     private static float _moveInterval = 2f;
     private static float _moveAmount = 0.5f;
-    private static float _moveTimer;
     
+    private float _moveTimer;
     private bool _goingLeft = true;
     private bool _queueUpMoveDown;
 
     private void Start()
     {
+        _startingPos = transform.position;
         foreach (Enemy enemy in GetComponentsInChildren<Enemy>())
         {
             _enemyList.Add(enemy);
@@ -23,11 +26,22 @@ public class EnemyRow : MonoBehaviour
 
     public void ReInit()
     {
+        transform.position = _startingPos;
         _goingLeft = true;
         foreach (Enemy enemy in _enemyList)
         {
             enemy.ReInit();
         }
+    }
+
+    public bool IsRowDead()
+    {
+        foreach (Enemy enemy in _enemyList)
+        {
+            if (!enemy.IsDead) return false;
+        }
+
+        return true;
     }
 
     private void Update()
@@ -58,6 +72,12 @@ public class EnemyRow : MonoBehaviour
         if (other.gameObject.CompareTag("Wall"))
         {
             _queueUpMoveDown = true;
+        }
+        else if (other.gameObject.CompareTag("PlayerArea"))
+        {
+            if (IsRowDead()) return;
+            
+            PlayerController.Instance.Kill();
         }
     }
 }

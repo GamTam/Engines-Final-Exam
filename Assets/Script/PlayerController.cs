@@ -2,8 +2,9 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class PlayerController : MonoBehaviour
+public class PlayerController : Singleton<PlayerController>
 {
+    [SerializeField] private GameObject _explosionPrefab;
     [SerializeField] private Bullet _bulletPrefab;
     [SerializeField] private float _moveSpeed = 10f;
     [SerializeField] private float _bulletCooldown = 0.1f;
@@ -47,7 +48,13 @@ public class PlayerController : MonoBehaviour
         if (other.gameObject.CompareTag("Enemy"))
         {
             other.gameObject.GetComponent<Bullet>().OnHitEnemy();
-            Destroy(gameObject);
+            Kill();
         }
+    }
+
+    public void Kill()
+    {
+        Instantiate(_explosionPrefab, transform.position, Quaternion.identity);
+        Destroy(gameObject);
     }
 }
