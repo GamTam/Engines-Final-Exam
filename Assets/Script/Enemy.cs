@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -9,9 +8,17 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float _bulletCooldown = 4f;
 
     private float _cooldownTimer;
+    public bool IsDead;
 
     private void Awake()
     {
+        ReInit();
+    }
+
+    public void ReInit()
+    {
+        IsDead = false;
+        gameObject.SetActive(true);
         _cooldownTimer = _bulletCooldown;
     }
     
@@ -32,8 +39,9 @@ public class Enemy : MonoBehaviour
         if (other.gameObject.CompareTag("Bullet"))
         {
             other.gameObject.GetComponent<Bullet>().OnHitEnemy();
-            Destroy(gameObject);
             Instantiate(_explosionPrefab, transform.position, Quaternion.identity);
+            gameObject.SetActive(false);
+            IsDead = true;
         }
     }
 }
