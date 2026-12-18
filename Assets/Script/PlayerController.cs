@@ -11,9 +11,11 @@ public class PlayerController : Singleton<PlayerController>
     
     private Vector2 _moveVector;
     private float _cooldownTimer;
+    private Vector2 _startPos;
     
     private void Start()
     {
+        _startPos = transform.position;
         InputManager.Controls.Player.Move.performed += OnMoveInput;
         InputManager.Controls.Player.Move.canceled += OnMoveInput;
         InputManager.Controls.Player.Fire.performed += FireBullet;
@@ -50,6 +52,11 @@ public class PlayerController : Singleton<PlayerController>
             other.gameObject.GetComponent<Bullet>().OnHitEnemy();
             Kill();
         }
+    }
+
+    public void ReInit()
+    {
+        transform.position = _startPos;
     }
 
     public void Kill()

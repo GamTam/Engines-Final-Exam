@@ -7,8 +7,9 @@ public class Enemy : MonoBehaviour
     [SerializeField] private GameObject _explosionPrefab;
     [SerializeField] private Bullet _bulletPrefab;
     [SerializeField] private float _bulletCooldown = 4f;
+    [SerializeField] private int _scoreValue = 100;
 
-    public event Action OnKilled;
+    public static event Action<int> OnKilled;
     private float _cooldownTimer;
     public bool IsDead;
 
@@ -40,11 +41,11 @@ public class Enemy : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Bullet"))
         {
-            OnKilled?.Invoke();
             other.gameObject.GetComponent<Bullet>().OnHitEnemy();
             Instantiate(_explosionPrefab, transform.position, Quaternion.identity);
             gameObject.SetActive(false);
             IsDead = true;
+            OnKilled?.Invoke(_scoreValue);
         }
     }
 }
