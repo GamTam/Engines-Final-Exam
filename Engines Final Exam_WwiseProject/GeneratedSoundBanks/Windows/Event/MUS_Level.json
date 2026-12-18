@@ -1,0 +1,58 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3861663441",
+    "Type": "Event",
+    "GUID": "{8DEE9260-F370-4BA3-B295-042068571680}",
+    "Language": "SFX",
+    "Hash": "{4AF0348B-6BC7-172E-2147-98BD802C2170}",
+    "ObjectPath": "MUS_Level",
+    "ShortName": "MUS_Level",
+    "Path": "Event/MUS_Level.bnk",
+    "Media": [
+     {
+      "Id": "237670095",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "MUS_P6Battle_loop.wav",
+      "Path": "Media/237670095.wem",
+      "CachePath": "99/{997F0395-8CF1-2A18-175A-51C42FFC8F31}.wem"
+     },
+     {
+      "Id": "1036857167",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "MUS_P6Battle_intro.wav",
+      "Path": "Media/1036857167.wem",
+      "CachePath": "BD/{BDF4F8CB-DEAB-9311-6873-048C38ADB55A}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3861663441",
+      "Name": "MUS_Level",
+      "ObjectPath": "\\Events\\Default Work Unit\\MUS_Level",
+      "GUID": "{8DEE9260-F370-4BA3-B295-042068571680}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "237670095"
+       },
+       {
+        "Id": "1036857167"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{2A359DE9-3EC0-481D-58D8-B5A8FA75AA3D}"
+ }
+}

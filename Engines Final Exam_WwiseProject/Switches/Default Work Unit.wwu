@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{FB1811E3-501D-4DE7-B2C2-F0B30134D824}" SchemaVersion="133">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{FB1811E3-501D-4DE7-B2C2-F0B30134D824}" PersistMode="Standalone"/>
+	</Switches>
+</WwiseDocument>
