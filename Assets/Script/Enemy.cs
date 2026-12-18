@@ -4,6 +4,7 @@ using Random = UnityEngine.Random;
 
 public class Enemy : MonoBehaviour
 {
+    [SerializeField] private GameObject _explosionPrefab;
     [SerializeField] private Bullet _bulletPrefab;
     [SerializeField] private float _bulletCooldown = 4f;
 
@@ -32,6 +33,7 @@ public class Enemy : MonoBehaviour
         {
             other.gameObject.GetComponent<Bullet>().OnHitEnemy();
             Destroy(gameObject);
+            Instantiate(_explosionPrefab, transform.position, Quaternion.identity);
         }
     }
 }

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2230cd78be759944a889672e5b91b61c, type: 3}
+  m_Name: CC76C4C4-55AC-4BDA-AB8D-484CF5B92588
+  m_EditorClassIdentifier: 
+  objectName: SND_BulletFire
+  id: 3129287605
+  guid: CC76C4C4-55AC-4BDA-AB8D-484CF5B92588
+  IsInUserDefinedSoundBank: 0

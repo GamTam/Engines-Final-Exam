@@ -369,6 +369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff8faeb1ef363c845b77843359a741f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _explosionPrefab: {fileID: 3237581417854299800, guid: 4d8a71c483bbe504f99af048e4fdae49, type: 3}
   _bulletPrefab: {fileID: 2092651877909730401, guid: 29a41b67401e95043ac70387aaa863cc, type: 3}
   _bulletCooldown: 1
 --- !u!4 &285605577
@@ -463,6 +464,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff8faeb1ef363c845b77843359a741f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _explosionPrefab: {fileID: 3237581417854299800, guid: 4d8a71c483bbe504f99af048e4fdae49, type: 3}
   _bulletPrefab: {fileID: 2092651877909730401, guid: 29a41b67401e95043ac70387aaa863cc, type: 3}
   _bulletCooldown: 1
 --- !u!4 &288820842
@@ -614,6 +616,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff8faeb1ef363c845b77843359a741f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _explosionPrefab: {fileID: 3237581417854299800, guid: 4d8a71c483bbe504f99af048e4fdae49, type: 3}
   _bulletPrefab: {fileID: 2092651877909730401, guid: 29a41b67401e95043ac70387aaa863cc, type: 3}
   _bulletCooldown: 1
 --- !u!61 &408335814
@@ -1112,6 +1115,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff8faeb1ef363c845b77843359a741f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _explosionPrefab: {fileID: 3237581417854299800, guid: 4d8a71c483bbe504f99af048e4fdae49, type: 3}
   _bulletPrefab: {fileID: 2092651877909730401, guid: 29a41b67401e95043ac70387aaa863cc, type: 3}
   _bulletCooldown: 1
 --- !u!4 &765890802
@@ -1141,6 +1145,7 @@ GameObject:
   - component: {fileID: 793486418}
   - component: {fileID: 793486417}
   - component: {fileID: 793486420}
+  - component: {fileID: 793486421}
   m_Layer: 0
   m_Name: WwiseGlobal
   m_TagString: Untagged
@@ -1212,6 +1217,40 @@ MonoBehaviour:
   scalingFactor: 1
   m_posOffsetData: {fileID: 0}
   listenerMask: 1
+--- !u!114 &793486421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 793486416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56b09c1d7709e8c4aa3f676027164fb7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  triggerList: f7e1664c
+  useOtherObject: 0
+  actionOnEventType: 0
+  curveInterpolation: 4
+  enableActionOnEvent: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 7a336506ea531ea49ba7626607821810, type: 2}
+  useCallbacks: 0
+  stopSoundOnDisable: 1
+  Callbacks: []
+  soundEmitterObject: {fileID: 0}
+  transitionDuration: 0
+  eventIdInternal: 0
+  valueGuidInternal: 
+  m_callbackDataInternal: {fileID: 0}
+  MultiPositionType: 1
+  multiPositionTypeLabel: 0
+  attenuationSphereColor: {r: 1, g: 0, b: 0, a: 0.1}
+  LargeModePositions: []
+  multiPositionArray: []
 --- !u!1 &917174574
 GameObject:
   m_ObjectHideFlags: 0
@@ -1720,6 +1759,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff8faeb1ef363c845b77843359a741f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _explosionPrefab: {fileID: 3237581417854299800, guid: 4d8a71c483bbe504f99af048e4fdae49, type: 3}
   _bulletPrefab: {fileID: 2092651877909730401, guid: 29a41b67401e95043ac70387aaa863cc, type: 3}
   _bulletCooldown: 1
 --- !u!4 &1556788948

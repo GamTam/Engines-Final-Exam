@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3129287605",
+    "Type": "Event",
+    "GUID": "{CC76C4C4-55AC-4BDA-AB8D-484CF5B92588}",
+    "Language": "SFX",
+    "Hash": "{F4D61CD2-4CAB-105D-9956-B419731315E6}",
+    "ObjectPath": "SND_BulletFire",
+    "ShortName": "SND_BulletFire",
+    "Path": "Event/SND_BulletFire.bnk",
+    "Media": [
+     {
+      "Id": "148835414",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SND_MenuMove.wav",
+      "Path": "Media/148835414.wem",
+      "CachePath": "38/{38C203EE-CE22-F66A-B653-A057FEE26758}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3129287605",
+      "Name": "SND_BulletFire",
+      "ObjectPath": "\\Events\\Default Work Unit\\SND_BulletFire",
+      "GUID": "{CC76C4C4-55AC-4BDA-AB8D-484CF5B92588}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.30390626",
+      "DurationMax": "4.8625",
+      "MediaRefs": [
+       {
+        "Id": "148835414"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{39ADD9C7-5939-8FF5-8BB4-0949A347D28B}"
+ }
+}

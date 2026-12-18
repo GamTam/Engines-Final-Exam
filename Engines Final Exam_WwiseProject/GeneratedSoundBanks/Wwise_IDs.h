@@ -14,6 +14,8 @@ namespace AK
     namespace EVENTS
     {
         static const AkUniqueID MUS_LEVEL = 3861663441U;
+        static const AkUniqueID SND_BULLETFIRE = 3129287605U;
+        static const AkUniqueID SND_DELTARUNEEXPLOSION = 1234450014U;
     } // namespace EVENTS
 
     namespace BUSSES

@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{5D72F61F-B9C2-4B8B-AF1A-6A7FB19CB60F}" SchemaVersion="133">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{5D72F61F-B9C2-4B8B-AF1A-6A7FB19CB60F}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{5D72F61F-B9C2-4B8B-AF1A-6A7FB19CB60F}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="SND_BulletFire" ID="{CC76C4C4-55AC-4BDA-AB8D-484CF5B92588}">
+					<ChildrenList>
+						<Action Name="" ID="{F2C1CAF2-6F9F-4CD7-807E-11DF5E7D50FE}" ShortID="209903575">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SND_BulletFire" ID="{C5C3DB7E-CD04-4863-92A6-8D0488FD5949}" WorkUnitID="{E8094022-4B8B-4A2A-BD28-4946694DAFDA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="SND_DeltaruneExplosion" ID="{C14B6DAA-6C9E-4724-A777-4A5FE5C47794}">
+					<ChildrenList>
+						<Action Name="" ID="{7F12358B-03A2-4E2C-9823-9ED5D66BD2EF}" ShortID="759597809">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SND_DeltaruneExplosion" ID="{DB32A922-4AF8-4F9D-A6A1-B74ACD48B4E0}" WorkUnitID="{E8094022-4B8B-4A2A-BD28-4946694DAFDA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="MUS_Level" ID="{5F5A34E1-A45C-4868-8363-3AEE2175CB34}">
+					<ChildrenList>
+						<Action Name="" ID="{90DB9A52-76C3-404B-B29D-E3A4A3F78FF8}" ShortID="57425365">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_Level" ID="{36C709F8-73BD-452D-AD55-8097EAC964D1}" WorkUnitID="{E8094022-4B8B-4A2A-BD28-4946694DAFDA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>
