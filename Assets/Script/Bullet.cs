@@ -1,0 +1,22 @@
+using UnityEngine;
+
+public class Bullet : MonoBehaviour
+{
+    [SerializeField] private float _moveSpeed = 15f;
+    [SerializeField] private float _timeToLive = 5f;
+
+    private void Update()
+    {
+        _timeToLive -= Time.deltaTime;
+
+        if (_timeToLive <= 0)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Vector2 pos = transform.position;
+        pos.y += _moveSpeed * Time.deltaTime;
+        transform.position = pos;
+    }
+}

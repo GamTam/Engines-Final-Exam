@@ -8,9 +8,7 @@ public static class InputManager
 	public enum ControlType
 	{
 		Player,
-		UI,
-		Battle,
-		Disabled
+		UI
 	}
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -25,7 +23,6 @@ public static class InputManager
 	{
 		Controls = new Controls();
 		Controls.Enable();
-		// Controls.Permanents.Enable();
 	}
 
 	public static void SetControlMode(ControlType controlType)
@@ -34,7 +31,6 @@ public static class InputManager
 
 		Controls.UI.Disable();
 		Controls.Player.Disable();
-		Controls.Battle.Disable();
 
 		switch (controlType)
 		{
@@ -45,17 +41,9 @@ public static class InputManager
 			case ControlType.UI:
 				Controls.UI.Enable();
 				break;
-			
-			case ControlType.Battle:
-				Controls.Battle.Enable();
-				break;
-
-			case ControlType.Disabled:
-				break;
 		}
 
-		bool controlEnabled = ControlMode == ControlType.Disabled;
-		Cursor.lockState = controlEnabled ? CursorLockMode.Locked : CursorLockMode.None;
-		Cursor.visible = !controlEnabled;
+		Cursor.lockState = CursorLockMode.Locked;
+		Cursor.visible = false;
 	}
 }
