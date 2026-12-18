@@ -4,7 +4,6 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : Singleton<PlayerController>
 {
-    [SerializeField] private GameObject _explosionPrefab;
     [SerializeField] private Bullet _bulletPrefab;
     [SerializeField] private float _moveSpeed = 10f;
     [SerializeField] private float _bulletCooldown = 0.1f;
@@ -61,7 +60,7 @@ public class PlayerController : Singleton<PlayerController>
 
     public void Kill()
     {
-        Instantiate(_explosionPrefab, transform.position, Quaternion.identity);
+        ExplosionSpawner.Instance.SpawnCubeAtPos(transform.position);
         Destroy(gameObject);
     }
 }

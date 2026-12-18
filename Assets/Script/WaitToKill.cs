@@ -4,6 +4,13 @@ public class WaitToKill : MonoBehaviour
 {
     [SerializeField] private float _timeUntilDeath = 1f;
     [SerializeField] private AK.Wwise.Event _explosionSound;
+
+    public void Init()
+    {
+        gameObject.SetActive(true);
+        _explosionSound.Post(gameObject);
+        _timeUntilDeath = 1f;
+    }
     
     private void Update()
     {
@@ -11,8 +18,7 @@ public class WaitToKill : MonoBehaviour
 
         if (_timeUntilDeath <= 0f)
         {
-            _explosionSound.Post(gameObject);
-            Destroy(gameObject);
+            gameObject.SetActive(false);
         }
     }
 }

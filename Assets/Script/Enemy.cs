@@ -4,7 +4,6 @@ using Random = UnityEngine.Random;
 
 public class Enemy : MonoBehaviour
 {
-    [SerializeField] private GameObject _explosionPrefab;
     [SerializeField] private Bullet _bulletPrefab;
     [SerializeField] private float _bulletCooldown = 4f;
     [SerializeField] private int _scoreValue = 100;
@@ -42,7 +41,7 @@ public class Enemy : MonoBehaviour
         if (other.gameObject.CompareTag("Bullet"))
         {
             other.gameObject.GetComponent<Bullet>().OnHitEnemy();
-            Instantiate(_explosionPrefab, transform.position, Quaternion.identity);
+            ExplosionSpawner.Instance.SpawnCubeAtPos(transform.position);
             gameObject.SetActive(false);
             IsDead = true;
             OnKilled?.Invoke(_scoreValue);
