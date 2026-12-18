@@ -5,9 +5,11 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     [SerializeField] private Bullet _bulletPrefab;
-    private float _moveSpeed = 10f;
+    [SerializeField] private float _moveSpeed = 10f;
+    [SerializeField] private float _bulletCooldown = 0.1f;
     
     private Vector2 _moveVector;
+    private float _cooldownTimer;
     
     private void Start()
     {
@@ -24,15 +26,28 @@ public class PlayerController : MonoBehaviour
 
     private void FireBullet(InputAction.CallbackContext context)
     {
+        if (_cooldownTimer > 0) return;
+
+        _cooldownTimer = _bulletCooldown;
         Instantiate(_bulletPrefab, transform.position, Quaternion.identity);
     }
 
     private void Update()
     {
+        _cooldownTimer -= Time.deltaTime;
         Vector2 pos = transform.position;
 
         pos.x += (_moveVector.x * _moveSpeed) * Time.deltaTime;
 
         transform.position = pos;
+    }
+
+    private void OnCollisionEnter2D(Collision2D other)
+    {
+        if (other.gameObject.CompareTag("Enemy"))
+        {
+            other.gameObject.GetComponent<Bullet>().OnHitEnemy();
+            Destroy(gameObject);
+        }
     }
 }

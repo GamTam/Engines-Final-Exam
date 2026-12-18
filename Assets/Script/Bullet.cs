@@ -19,4 +19,9 @@ public class Bullet : MonoBehaviour
         pos.y += _moveSpeed * Time.deltaTime;
         transform.position = pos;
     }
+
+    public void OnHitEnemy()
+    {
+        Destroy(gameObject);
+    }
 }
